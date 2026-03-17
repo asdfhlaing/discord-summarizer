@@ -1,0 +1,4 @@
+{
+  "user_ids": [],
+  "_comment": "Add Discord user IDs (as strings) for users who get trolled ~33% of the time. Example: [\"123456789012345678\"]"
+}

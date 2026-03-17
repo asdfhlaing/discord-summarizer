@@ -1,0 +1,23 @@
+# Environment variables (contains API keys)
+.env
+
+# Runtime data
+usage_log.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
